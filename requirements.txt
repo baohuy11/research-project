@@ -1,0 +1,7 @@
+torch>=2.4
+transformers>=5.0
+accelerate
+huggingface_hub
+datasets  # streaming PMC-VQA mirror; pyarrow for HallusionBench parquet
+pillow
+torchvision  # required by the fast image processors used by Qwen2.5-VL / InternVL
